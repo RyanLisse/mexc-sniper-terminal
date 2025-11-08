@@ -1,0 +1,17 @@
+[install]
+# Use fast install with cache
+cache = true
+frozenLockfile = true
+
+[run]
+# Enable hot reload
+hot = true
+
+[test]
+# Use Bun's native test runner
+preload = ["./tests/setup.ts"]
+
+[websocket]
+# Optimize WebSocket performance
+maxPayloadLength = 16777216  # 16MB
+backpressureLimit = 1048576   # 1MB

@@ -1,0 +1,7 @@
+{
+  "metricsPort": 9090,
+  "healthCheckPort": 8080,
+  "logLevel": "info",
+  "enableMetricsPersistence": true
+}
+

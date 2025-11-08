@@ -1,0 +1,7 @@
+{
+  "orderType": "LIMIT_MAKER",
+  "timeInForce": "GTC",
+  "targetLatency": 50,
+  "alertThreshold": 100
+}
+

@@ -1,0 +1,9 @@
+{
+  "mode": "paper",
+  "maxPositionSize": 100,
+  "maxDailyLoss": 50,
+  "stopLossPercent": 2,
+  "takeProfitPercent": 5,
+  "defaultSymbols": ["BTCUSDT", "ETHUSDT"]
+}
+
